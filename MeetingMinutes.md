@@ -20,3 +20,5 @@
   * Review user stories brainstorm
   * Put user stories into Github projects
   * Very rough draft project description
+  * Assign Scrum master and project manager for next iteration
+  * talk about our skills and what we're good at
