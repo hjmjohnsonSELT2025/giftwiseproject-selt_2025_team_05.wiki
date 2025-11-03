@@ -8,7 +8,7 @@
   * Style points for UI?
   * Github projects ok?
 
-* User stories brainstorming responsibilities (goal: 3 stories per person on the whiteboard by 5pm Tuesday 11/4)
+* User stories brainstorming responsibilities (goal: 3 stories or more per person on the whiteboard by 5pm Tuesday 11/4)
 * [Whiteboard link](https://whiteboard.cloud.microsoft/me/whiteboards/p/c3BvOmh0dHBzOi8vaW93YS1teS5zaGFyZXBvaW50LmNvbS9wZXJzb25hbC90am9obnNvbjQzX3Vpb3dhX2VkdQ%3d%3d/b!JRjo7POhykO7xkHZUhV4P1yoAjcc1UVOmL06_mc0KLQZp0v6ybOiTagwIzze-jQk/01YGRNWPHKLTWL25BC4JDJTNOS3YUGLY7P?web=1)
   * a, f Tatum
   * b, g Jake
