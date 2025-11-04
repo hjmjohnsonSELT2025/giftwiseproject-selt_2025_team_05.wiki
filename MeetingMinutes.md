@@ -29,7 +29,7 @@
 
 * Questions:
   * Ask: Is the app meant to be used by an individual user to track what gifts they've bought for others, or is it meant for multi-users to suggest gifts and buy gifts for each other/view what other users already bought for other ppl?
-    * Leaning more towards individual events rather than collaborative events, but Cavan will ask Prof for clarity
+    * Leaning more towards this workflow: user creates personal event, adds their friends. Can see their friend's wish list and select what gifts to buy, but Cavan will ask Prof for clarity
   * Style points for UI?
     * functionality = most important, but if it's pretty, will appeal more to graders
   * Github projects ok?
