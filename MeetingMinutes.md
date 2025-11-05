@@ -35,3 +35,13 @@
   * Github projects ok?
     * yes
     * Add user stories as issues within project. use labels for story points.
+# 2025-11-5 In person meeting
+## Attended by Kuan-Chieh, Tatum, Trung, Carlo, Jake
+
+* Discussed project direction: more personal event planner than social, collaborative events
+* Initial discussions for what models we need
+  * Decided we want to be able to add people to our lists (for gift giving) that don't have an account and won't want to make one (like Grandma). How do we structure the models so that we can store gift info for both account holders and non-account holders? We don't know, will brainstorm this week and discuss further
+
+* TODO:
+  * Everyone puts their user stories in the Github issues by this Friday before class ends
+  * Next meeting, we vote on points for each story and start deciding which ones to do for first sprint
