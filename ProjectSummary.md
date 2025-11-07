@@ -10,6 +10,7 @@ Questions for Customers:
 * Should the names of the gift givers be anonymous? For example, instead of letting every user know that Tatum has purchased a gift for Mom, should we just show that "someone purchased this gift already?"
 * For the Event chat, do you want a user to be able to message all other users at the same time, or should the user only be able to talk to one other person at a time (or do you want both capabilities)?
 * Is our idea of handling public versus private events in line with your vision? If not, what would you like changed?
+* Any opinions on the lo-fi sketches are appreciated.
 
 # Example use case: Christmastime
 <img width="652" height="810" alt="image" src="https://github.com/user-attachments/assets/a62f6b28-a453-4c97-9de1-4258182638e4" />
