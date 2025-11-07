@@ -1,6 +1,8 @@
 Project summary:
 a few paragraphs, less than a page
 
+add lofi mockup to this
+
 * User sets up a profile associated with their email address
 * User adds items they want to receive to their Wish List
 * Users create Events that other Users can join (ex. "Christmas 2025")
