@@ -45,3 +45,15 @@
 * TODO:
   * Everyone puts their user stories in the Github issues by this Friday before class ends
   * Next meeting, we vote on points for each story and start deciding which ones to do for first sprint
+
+# 2025-11-7 In person meeting
+## Attended by Kuan-Chieh, Tatum, Trung, Carlo, Jake
+
+* Started assigning points for tracking velocity
+* Discussed the project workflow associated with specific user stories
+  * User stories have been labeled based on requirements and certain user stories have been identified as a potential feature
+* Started the rough draft of the project summary, but will need to revise later
+
+* TODO:
+  * Everyone reviews the project summary before the deadline (11-7-25 at 11:59pm)
+  * We need to meet again over the weekend to finish assigning points to user stories (submit your when2meet in order to set a meeting time over Teams)
