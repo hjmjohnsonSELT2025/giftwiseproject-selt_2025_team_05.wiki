@@ -1,18 +1,25 @@
-Project summary:
-a few paragraphs, less than a page
-
-add lofi mockup to this
+## Project Summary
 
 GiftWise streamlines gift-giving for special events, ensuring that everyone gets the perfect gift. Users share wish lists, collaborate on buying gifts, and receive AI-generated gift suggestions. Each user creates a profile associated with their email address. They can populate the profile with their likes, dislikes, and demographic information (including age, gender, etc.) to get accurate AI gift suggestions. Each user also has a Wish List containing all of the items they'd like to receive as gifts, which they may add to or edit at any time.
 
 The purpose of GiftWise is to coordinate gift-giving for a particular event with multiple users. The main workflow of a user is illustrated in the lo-fi drawings below. To coordinate gift-giving with a group of their friends/family, a user first creates an Event. The user then becomes the host of the Event. Each Event has a title (ex. "Christmas 2025") and can be public or private. Public Events are visible to any other user and may be joined by anyone, while private Events are only visible/joinable by users that the host invites. Hosts can invite other users to join any Event (Public or Private) and may remove users from the Event. Once a user accepts the invite to join an Event, the user selects the items from their Wish List that they want others in the Event to view (and potentially gift to them). The user can also set their own personal budget for the Event. The user's personal budget is the maximum amount of money that the user wants to spend on gifts for that Event.
 
-From the Event's main page, users can view the other users that have joined the Event. If they select the name of another user, they can view a list of the gifts that the user wants. They can also see if someone has "claimed" an item on the user's gift list. Claiming a gift means that a user is signaling to others that they're planning on getting that gift for that user, and only one user can claim a single gift. Once the user who claimed the gift has actually gone out and bought it, the user marks that the gift has been purchased. If another user views that particular person's gift list, they will see that that gift has already been purchased. After a user claims a gift, the user's budget updates. If the user tries to go over budget, they will get a notification that will ask them to reconsider.
+From the Event's main page, users can view the other users that have joined the Event. They can message any other user in a general Event chat. If they select the name of another user, they can view a list of the gifts that the user wants. They can also see if someone has "claimed" an item on the user's gift list. Claiming a gift means that a user is signaling to others that they're planning on getting that gift for that user, and only one user can claim a single gift. Once the user who claimed the gift has actually gone out and bought it, the user marks that the gift has been purchased. If another user views that particular person's gift list, they will see that that gift has already been purchased. After a user claims a gift, the user's budget updates. If the user tries to go over budget, they will get a notification alerting them to the budget constraint.
 
+When choosing gifts for their family/friends, users are not limited to the gifts that are on their loved ones' wish lists. The user can use an LLM to generate gift suggestions or can type in their own gift idea, which is then added to the recipient's list. Additionally, the user can save LLM-generated gift ideas for that person so they can decide what to get them later on.
 
 Questions for Customers:
-* Should the names of the gift givers be anonymous? For example, instead of letting every user know that Tatum has purchased a gift for Mom, should we just show that "someone purchased this gift already?"
+*Should the names of the gift givers be anonymous? For example, instead of letting every user know that Tatum has purchased a gift for Mom, should we just show that "someone purchased this gift already?"
+* For the Event chat, do you want a user to be able to message all other users at the same time, or should the user only be able to talk to one other person at a time (or do you want both capabilities)?
 
+# Example use case: Christmastime
+<img width="652" height="810" alt="image" src="https://github.com/user-attachments/assets/a62f6b28-a453-4c97-9de1-4258182638e4" />
+<img width="693" height="755" alt="image" src="https://github.com/user-attachments/assets/c22d016c-30af-471e-9de4-d77cbf4b2eb0" />
+
+
+***
+
+Notes (Team use):
 * User sets up a profile associated with their email address
 * User adds items they want to receive to their Wish List
 * Users create Events that other Users can join (ex. "Christmas 2025")
