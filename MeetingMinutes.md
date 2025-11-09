@@ -16,7 +16,7 @@
   * d Kuan-Chieh
   * e Carlo
 
-* Next meeting: 11/5 at 12:20 pm
+* Next group meeting: 11/5 at 12:20 pm
   * Talk about what Cavan said, answers to questions
   * Review user stories brainstorm
   * Put user stories into Github projects
@@ -24,6 +24,7 @@
   * Assign Scrum master and project manager for next iteration
   * talk about our skills and what we're good at
 
+---
 # 2025-11-4 Cavan's OH Teams
 ## Attended by Kuan-Chieh and Tatum
 
@@ -35,6 +36,8 @@
   * Github projects ok?
     * yes
     * Add user stories as issues within project. use labels for story points.
+
+---
 # 2025-11-5 In person meeting
 ## Attended by Kuan-Chieh, Tatum, Trung, Carlo, Jake
 
@@ -46,6 +49,7 @@
   * Everyone puts their user stories in the Github issues by this Friday before class ends
   * Next meeting, we vote on points for each story and start deciding which ones to do for first sprint
 
+---
 # 2025-11-7 In person meeting
 ## Attended by Kuan-Chieh, Tatum, Trung, Carlo, Jake
 
@@ -57,3 +61,18 @@
 * TODO:
   * Everyone reviews the project summary before the deadline (11-7-25 at 11:59pm)
   * We need to meet again over the weekend to finish assigning points to user stories (submit your when2meet in order to set a meeting time over Teams)
+
+---
+# 2025-11-9 Virtual Meeting
+## Attended by Kuan-Chieh, Tatum, Trung, Carlo, Jake
+
+* Clarified features and direction
+* Finished adding missing stories
+* Finished adding story points
+* Assigned stories for sprint 1
+* Discussed branching and PR strategy
+
+### Todo
+* Commit skeleton code to GitHub
+* ER Diagrams
+* Deploy to Heroku
