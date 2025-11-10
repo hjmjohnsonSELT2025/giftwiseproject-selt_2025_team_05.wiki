@@ -76,3 +76,14 @@
 * Commit skeleton code to GitHub
 * ER Diagrams
 * Deploy to Heroku
+
+---
+# 2025-11-10 Virtual Meeting
+## Attended by Kuan-Chieh, Tatum, Trung, Carlo, Jake
+
+* Continued discussing the ER Digagram (still a work in progress, we will update as we carry out the project)
+* Started a development branch on GitHub
+
+### Todo
+* Finish our user stories by Thursday so we can have our work ready on Friday
+* Each team member will be responsible for writing their own model, corresponding with their user story
