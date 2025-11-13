@@ -1,9 +1,9 @@
 # Rules
 
 ## Branching
-* Always work off of the _develop_ branch
+* Always work off of the main branch
     * I.e, create _feature_ branches
-* Open PR from the feature branch into develop
+* Open PR from the feature branch into main
 
 ## Merging
 
