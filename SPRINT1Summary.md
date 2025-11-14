@@ -12,7 +12,7 @@
 ## Features Not Completed
 * Add another user to friends list
 * Delete another user from friends list
-* A user can set their own personl budget for an event
+* A user can set their own personal budget for an event
 * Reset password
 * Join event as a participant
 * select items from their wish list that a user wants others to see for a certain event
