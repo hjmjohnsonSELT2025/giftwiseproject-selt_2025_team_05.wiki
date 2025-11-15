@@ -97,7 +97,7 @@
 
 
 ---
-# 2025-11-14 Virtual Meeting
+# 2025-11-14 In person Meeting
 ## Attended by Kuan-Chieh, Tatum, Trung, Carlo, Jake
 
 * Disscussed and resolved the deployment problem.
