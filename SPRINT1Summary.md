@@ -30,7 +30,9 @@
 ## UI/Storyboard Sketches
 <img width="652" height="810" alt="image" src="https://github.com/user-attachments/assets/a62f6b28-a453-4c97-9de1-4258182638e4" />
 <img width="693" height="755" alt="image" src="https://github.com/user-attachments/assets/c22d016c-30af-471e-9de4-d77cbf4b2eb0" />
+
 ### Stories for this sprint:
-![original-3C064F38-38E9-4B42-84F8-C3CD73D4A201](https://github.com/user-attachments/assets/010b132a-59f7-4fdf-a997-4f5e00668010)
-![original-50C70396-5B5E-4264-BAFF-9F2421167E46](https://github.com/user-attachments/assets/8010cb30-eda9-4969-80dc-092af8129b0e)
-![original-54DC60D1-10CE-4C5F-8894-F8068E87F671](https://github.com/user-attachments/assets/9db364d9-c2c3-483e-9a70-4177e8577201)
+
+![original-3C064F38-38E9-4B42-84F8-C3CD73D4A201](https://github.com/user-attachments/assets/61ce9e95-7277-44d6-b20e-588db72c861a)
+![original-50C70396-5B5E-4264-BAFF-9F2421167E46](https://github.com/user-attachments/assets/9362b629-6209-450b-a36d-425c529c8c5c)
+![original-54DC60D1-10CE-4C5F-8894-F8068E87F671](https://github.com/user-attachments/assets/6fc9923a-f15d-4207-9df5-52e641d6c44e)
