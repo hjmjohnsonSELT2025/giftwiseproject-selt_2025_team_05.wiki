@@ -31,10 +31,6 @@
 <img width="652" height="810" alt="image" src="https://github.com/user-attachments/assets/a62f6b28-a453-4c97-9de1-4258182638e4" />
 <img width="693" height="755" alt="image" src="https://github.com/user-attachments/assets/c22d016c-30af-471e-9de4-d77cbf4b2eb0" />
 ### Stories for this sprint:
-<img width="1640" height="2360" alt="original-3C064F38-38E9-4B42-84F8-C3CD73D4A201" src="https://github.com/user-attachments/assets/d99cd39b-0aa5-4afd-8052-21b153b4c37b" />
-<img width="1640" height="2360" alt="original-50C70396-5B5E-4264-BAFF-9F2421167E46" src="https://github.com/user-attachments/assets/650c3daf-4171-4b10-8d44-3542d8add818" />
-<img width="1640" height="2360" alt="original-54DC60D1-10CE-4C5F-8894-F8068E87F671" src="https://github.com/user-attachments/assets/9d9f32a5-72c5-4cc7-8244-4dcf9d41b1d0" />
-
-
-
-
+![original-3C064F38-38E9-4B42-84F8-C3CD73D4A201](https://github.com/user-attachments/assets/010b132a-59f7-4fdf-a997-4f5e00668010)
+![original-50C70396-5B5E-4264-BAFF-9F2421167E46](https://github.com/user-attachments/assets/8010cb30-eda9-4969-80dc-092af8129b0e)
+![original-54DC60D1-10CE-4C5F-8894-F8068E87F671](https://github.com/user-attachments/assets/9db364d9-c2c3-483e-9a70-4177e8577201)
