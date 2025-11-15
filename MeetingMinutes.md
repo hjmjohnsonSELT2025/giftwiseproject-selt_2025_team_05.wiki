@@ -88,8 +88,17 @@
 * Finish our user stories by Thursday so we can have our work ready on Friday
 * Each team member will be responsible for writing their own model, corresponding with their user story
 
-# 2025-11-10 In person meeting
+# 2025-11-12 In person meeting
 ## Attended by Kuan-Chieh, Tatum, Trung, Carlo, Jake
 
 * Discussed branch and merging strategies: now, we're going to PR to merge to main instead of dev. This makes Heroku deployment easier.
 * Merge outstanding PRs to main and deploy to Heroku today
+
+
+---
+# 2025-11-10 Virtual Meeting
+## Attended by Kuan-Chieh, Tatum, Trung, Carlo, Jake
+
+* Disscussed and resolved the deployment problem.
+* Finish up the wiki page
+* Add more rspec and cucumber test
