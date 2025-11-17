@@ -103,3 +103,10 @@
 * Disscussed and resolved the deployment problem.
 * Finish up the wiki page
 * Add more rspec and cucumber test
+
+---
+# 2025-11-17 In person Meeting
+## Attended by Kuan-Chieh, Tatum, Trung, Carlo, Jake
+
+* Assigned user stories to everyone for Sprint 2 and updated the project tab
+* Discussed database schema regarding the Friendship feature
