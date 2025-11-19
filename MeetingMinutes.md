@@ -110,3 +110,11 @@
 
 * Assigned user stories to everyone for Sprint 2 and updated the project tab
 * Discussed database schema regarding the Friendship feature
+
+# 2025-11-19 In person Meeting
+## Attended by Kuan-Chieh, Tatum, Trung, Carlo, Jake
+
+* 11/21- Retro/Sprint 2 planning in detail meeting during class time
+  * Formal roles, velocity estimate from Sprint 1
+* User can add anyone (not just their friends) to the event
+* Add templates for PR - Carlo, also look at project board layout
