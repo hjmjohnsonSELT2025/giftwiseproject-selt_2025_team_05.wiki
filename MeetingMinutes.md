@@ -132,5 +132,5 @@
   * Avoiding deadline scramble: improve PR response time, ID blockers when giving out user story assignments, starting earlier on assigned stories
 * Wednesday 11/26: 10 am meeting. Keep it short
 * Friday 11/28: 10 am, short meeting.
-
+* HW for everyone: If you made a branch, delete it from the remote repo if you don't need it anymore.
 
