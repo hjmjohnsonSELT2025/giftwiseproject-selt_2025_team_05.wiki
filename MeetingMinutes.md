@@ -118,3 +118,19 @@
   * Formal roles, velocity estimate from Sprint 1
 * User can add anyone (not just their friends) to the event
 * Add templates for PR - Carlo, also look at project board layout
+
+# 2025-11-21 Teams Meeting
+## Attended by Kuan-Chieh, Tatum, Trung, Carlo, Jake
+
+* Last sprint: velocity was 19 points/week
+  * Very rushed. Want to take more time to flush out test cases and feel less rushed in future. If we have time, would be good to pull in more steps. But want to make sure we have time to address any deployment issues that might come up.
+* This sprint, we have 34 points to complete
+* Scrum Master: Carlo. Wants to reorganize Github project
+* Product Owner: Trung. If we have any TA questions, he'll interface.
+* Things to improve for next Sprint:
+  * PR's: Need an improvement on response time. Ideally, would have two people giving feedback on PR. If two people don't give feedback within 6 hours, send a message to the group.
+  * Avoiding deadline scramble: improve PR response time, ID blockers when giving out user story assignments, starting earlier on assigned stories
+* Wednesday 11/26: 10 am meeting. Keep it short
+* Friday 11/28: 10 am, short meeting.
+
+
