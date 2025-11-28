@@ -8,6 +8,7 @@
 * Reject event invitation
 * Add ability to chat with a Gift Suggestion Assistant
 * Select a gift for someone else in an event
+  * Right now, you can view a user's wish list within an event. You can select a gift from the wish list to get for them by "claiming" the gift. This indicates to everyone else in the event that you intend to purchase this item for that user. However, if you don't see anything on their wish list that you want to buy, you can add your own gift suggestion to that person's list. The person will not see your gift suggestion as part of their wish list, since they didn't add it themselves.
 * Mark a gift idea as "Purchased"
 * Give Gift Assistant a Preloaded Context
 * Add user facing option to generate gift ideas
