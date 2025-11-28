@@ -8,3 +8,4 @@ Welcome to the giftwiseproject-selt_2025_team_05 wiki!
 
 Sprint Deliverables
 * [Sprint 1](https://github.com/hjmjohnsonSELT2025/giftwiseproject-selt_2025_team_05/wiki/SPRINT1Summary)
+* [Sprint 2](https://github.com/hjmjohnsonSELT2025/giftwiseproject-selt_2025_team_05/wiki/SPRINT2Summary)
