@@ -26,3 +26,4 @@
 
 [Event page.pdf](https://github.com/user-attachments/files/23827971/Event.page.pdf)
 <img width="1152" height="648" alt="LowFiGiftAssistant" src="https://github.com/user-attachments/assets/3f556699-145e-4517-a5c1-b1649e930a44" />
+[SELT Friends UI sketches.pdf](https://github.com/user-attachments/files/23830010/SELT.Friends.UI.sketches.pdf)
