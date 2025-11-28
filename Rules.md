@@ -23,4 +23,3 @@ OLD:
 ## Code Coverage
 * Additions and changes to functionality must be accompanied by a relevant suite of bdd and unit tests
 * Aim to maintain 90% coverage for each relevant file
-* 
