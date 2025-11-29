@@ -1,4 +1,5 @@
-# Rules
+# Rules and Standards
+Here is a list of rules, standards, and conventions that the team follows. For the majority of time, these rules should be explicitly followed. However, there are exceptions. When breaking a rule, make sure the team is aware ahead of time.
 
 ## Branching
 * Always work off of the main branch
