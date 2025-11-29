@@ -14,6 +14,7 @@
 * Add user facing option to generate gift ideas
 * Delete a user from my friends list
 * Add a user to my friends list
+* Add forget password feature
 
 ## Features Not Completed
 
