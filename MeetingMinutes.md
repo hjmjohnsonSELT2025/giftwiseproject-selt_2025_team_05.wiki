@@ -137,8 +137,15 @@
 
 ---
 # 2025-11-28 Virtual Meeting
-## Attended by Kuan-Chieh, Tatum, Trung, Carlo,
+## Attended by Kuan-Chieh, Tatum, Trung, Carlo
 
 * Discussed status of team and deliverables and plan for closing out the sprint
 * Assigned Trung to come up with the current database diagram, Tatum to update grading.json, AJ to finish Sprint 2 wiki page, and Carlo to git tag the final commit and update the coverage directory
+
+
+---
+# 2025-12-1 In person meeting
+## Attended by Kuan-Chieh, Tatum, Trung, Carlo, Jake
+
+* Picked out user stories
 
