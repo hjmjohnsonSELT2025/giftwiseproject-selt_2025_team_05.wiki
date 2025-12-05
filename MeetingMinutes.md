@@ -149,3 +149,12 @@
 
 * Picked out user stories
 
+---
+# 2025-12-5 In person meeting
+## Attended by Kuan-Chieh, Tatum, Trung, Carlo, Jake
+
+* Discussed proposals/potentially breaking changes
+* Talked about what we are working on and what blockers there are
+* Todo:
+    * Carlo to get styling changes up asap 
+
