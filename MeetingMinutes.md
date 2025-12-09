@@ -158,3 +158,12 @@
 * Todo:
     * Carlo to get styling changes up asap 
 
+---
+# 2025-12-8 In person meeting
+## Attended by Kuan-Chieh, Tatum, Trung, Carlo, Jake
+
+* Discuss layout/design changes
+* Discussed where everybody is at and what their next work is
+* Identified blockers and plan to move
+* Will have a meeting on 12/9/2025 at 8:00pm to discuss a big design change
+
