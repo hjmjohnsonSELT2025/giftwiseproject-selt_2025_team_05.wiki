@@ -178,4 +178,7 @@
 ## Attended by Kuan-Chieh, Tatum, Trung, Carlo, Jake
 
 * Note: Sprint 3 Scrum Master = Tatum, Product Owner = Kuan-Chieh
-* 
+* Discuss final presentation requirements
+* Discuss 2-min video script, made a layout
+
+* Will meet on Teams 12/12/25 at 11:30 am
