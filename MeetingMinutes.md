@@ -167,3 +167,15 @@
 * Identified blockers and plan to move
 * Will have a meeting on 12/9/2025 at 8:00pm to discuss a big design change
 
+---
+# 2025-12-9 Teams meeting
+## Attended by Kuan-Chieh, Tatum, Trung, Jake
+
+* Approved Layout 2 for the selecting a gift for a friend. Approved and pushed to main
+
+---
+# 2025-12-10 In person meeting
+## Attended by Kuan-Chieh, Tatum, Trung, Carlo, Jake
+
+* Note: Sprint 3 Scrum Master = Tatum, Product Owner = Kuan-Chieh
+* 
