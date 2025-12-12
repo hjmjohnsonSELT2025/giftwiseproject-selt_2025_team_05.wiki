@@ -182,3 +182,42 @@
 * Discuss 2-min video script, made a layout
 
 * Will meet on Teams 12/12/25 at 11:30 am
+
+---
+# 2025-12-10 In person meeting
+## Attended by Kuan-Chieh, Tatum, Trung, Carlo, Jake
+
+Clip 1: User 1's Account
+* new user creates an account, mention it. don't show it for time sake.
+* sign in. mention that if you forgot password, then you can reset it via email.
+* Add an item on my wishlist
+* Add a friend (User 2). Say that User 2 can accept or reject the friend request.
+* make an event. Say that because User 2 accepted my request and is now my friend, i can add them to the eevnt. When you create an event, you have the quick shortcut option to add friends to an event.
+* Go to the event view that I just made as User 1. Say that if I want to clone the event, I can to make it easy to make new events.
+
+Clip 2: User 2's Account
+* accept the invitation to user 2's event
+* Go into the View Event view
+* Set budget for event 1st
+* Click on Get Gifts for User 1
+* Get a gift for my friend from their wishlist. Show claiming and unclaiming. Show that if I try to add a gift that'll put me over budget, I can't
+* AI Assistant adding a custom gift
+* Go back to main event page. Show how budget updates when I purchase stuff.
+* Event reminder, show email in inbox, hit the link in the email to view event.
+
+* Carlo will film and edit the 2 min video
+
+* Presentation: Tatum will start and share them with the group this afternoon 12/12/25
+  * brief review of project scope and objectives
+  * A little bit about your implementation: Database schema, use. Final ER diagram.
+    use of JavaScript/AJAX (mostly for form validation), backend APIs (openai wrapper, gmail api), noteworthy Gems (sentry debug for prod, ruby openai gem, etc.)
+  * An overview of Github projects site (stories completed, sprint velocities, etc.). Brief iteration by iteration summary (velocity for each   iteration plus stories completed in each iteration)
+  * Discussion of testing: test methodology for unit testing, acceptance testing, regression testing; coverage.
+  * Process rules: review process, branching
+  * CI/CD setup
+  * Lessons learned (what went right, what went wrong)
+
+TODO:
+* Get slides done by Sunday meeting 12/14 at 2 pm. Will rehearse/time presentation then
+* Make PR for adding BDD branch by EOD today 12/12: Tatum
+* Jake PR gift history by EOD today 12/12
