@@ -184,7 +184,7 @@
 * Will meet on Teams 12/12/25 at 11:30 am
 
 ---
-# 2025-12-10 In person meeting
+# 2025-12-12 In person meeting
 ## Attended by Kuan-Chieh, Tatum, Trung, Carlo, Jake
 
 Clip 1: User 1's Account
