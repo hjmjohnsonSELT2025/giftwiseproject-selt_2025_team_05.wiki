@@ -4,7 +4,7 @@ Users create profiles and wish lists, join events, claim gifts, track personal b
 
 ---
 ## Mini Guide
-[HOW-TO](HOW-TO)
+- [HOW-TO](HOW-TO)
 
 ## TOC
 
