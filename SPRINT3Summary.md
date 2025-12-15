@@ -20,5 +20,4 @@
 <img width="952" height="873" alt="image" src="https://github.com/user-attachments/assets/b471aaf8-18ce-4577-8ae8-ff4576376431" />
 
 ## Sketches for stories in this sprint:
-
-
+![Image (7)](https://github.com/user-attachments/assets/8eacf094-2d97-496d-aaee-64eeb7ad9503)
