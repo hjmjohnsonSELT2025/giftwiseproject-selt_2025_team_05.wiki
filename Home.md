@@ -3,6 +3,8 @@ GiftWise is a Ruby based application that helps friends and families coordinate 
 Users create profiles and wish lists, join events, claim gifts, track personal budgets, and get AI powered gift suggestions tailored to each recipient.
 
 ---
+## Mini Guide
+[HOW-TO](HOW-TO)
 
 ## TOC
 
