@@ -221,3 +221,24 @@ TODO:
 * Get slides done by Sunday meeting 12/14 at 2 pm. Will rehearse/time presentation then
 * Make PR for adding BDD branch by EOD today 12/12: Tatum
 * Jake PR gift history by EOD today 12/12
+
+---
+# 2025-12-14 Teams meeting
+## Attended by Kuan-Chieh, Tatum, Trung, Jake, Carlo
+
+* Discussed progress on 2 minute demo video
+* Discussed order of slides, who will present certain slides, and what information is still needed
+* Assigned Carlo to push coverage files and sprint 3 tag
+* Assigned Tatum to track sprint 3 velocity
+* Assigned Trung to finalize final deployment
+* Planned to meet on Dec 15 at 11:30am to wrap up presentation and artifacts
+
+---
+# 2025-12-15 Teams meeting
+## Attended by Kuan-Chieh, Tatum, Trung, Jake, Carlo
+
+* Reviewed slides
+* Carlo to update meeting minutes
+* Trung to upload a how to guide to wiki pages
+* Have powerpoint finished by 10pm to be ready for upload
+* Tatum will upload finalized artifacts
