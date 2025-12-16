@@ -15,6 +15,7 @@ Users create profiles and wish lists, join events, claim gifts, track personal b
 ## Sprint Deliverables
 - [Sprint 1](SPRINT1Summary)
 - [Sprint 2](SPRINT2Summary)
+- [Sprint 3](SPRINT3Summary)
 
 ---
 
